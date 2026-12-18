@@ -1,5 +1,6 @@
 # Byte-compiled / optimized / DLL files
 models/
+*.pem
 *.wav
 __pycache__/
 *.py[codz]
