@@ -1,4 +1,6 @@
 # Byte-compiled / optimized / DLL files
+models/
+*.wav
 __pycache__/
 *.py[codz]
 *$py.class
